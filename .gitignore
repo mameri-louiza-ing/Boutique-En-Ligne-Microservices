@@ -1,0 +1,27 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java et Maven
+target/
+*.class
+
+# Visual Studio Code
+.vscode/
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Frontend
+node_modules/
+dist/
+
+# Windows
+Thumbs.db
+desktop.ini
